@@ -1,5 +1,6 @@
 """A python wrapper for IQ Option API."""
 
+import utils.session
 import logging
 
 def _prepare_logging():
